@@ -1,5 +1,6 @@
 # Day07 과제 제출
 
+## 제출일 : 2026.12.27
 ## 파일명 : assignment_day07_project.ipynb
 
 ## 1. 당뇨병 예측
